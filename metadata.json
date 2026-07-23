@@ -1,0 +1,6 @@
+{
+  "name": "Aetheria Math Studio - Advanced Scientific & AI Engine",
+  "description": "An ultra-precision, aesthetic scientific computing studio featuring AI step-by-step math solver, graphing canvas, equation solver, financial calculator, and customizable themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
